@@ -1,0 +1,8 @@
+{
+  "name": "Echat Empresas - Políticas de Privacidade",
+  "description": "Página de políticas de privacidade oficial do Echat Empresas, desenvolvida pela Inter Comunicação e Mídia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
